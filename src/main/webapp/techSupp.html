@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Support Technique</title>
+</head>
+<body>
+    <h1>Formulaire de Support Technique</h1>
+    <form action="techSupp.jsp" method="post">
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+        
+        <label for="logiciel">Logiciel&nbsp;:</label>
+        <select name="logiciel" id="logiciel">
+            <option value="Microsoft Excel">Microsoft Excel</option>
+            <option value="Microsoft Word">Microsoft Word</option>
+            <option value="Microsoft PP">Microsoft PowerPoint</option>
+            <option value="BJ">BlueJ</option>      
+        </select><br><br>
+
+        <label for="systeme">Système d'exploitation&nbsp;:</label>
+        <select name="systeme" id="systeme">
+            <option value="Linux">Linux</option>
+            <option value="Windows">Windows</option>
+            <option value="Ubuntu">Ubuntu</option>
+            <option value="MacOS">MacOS</option>      
+        </select><br><br>
+
+        <label for="description">Description du problème:</label><br>
+        <textarea id="description" name="description" rows="4" required></textarea><br><br>
+
+        <input type="submit" value="Soumettre">
+    </form>
+</body>
+</html>
